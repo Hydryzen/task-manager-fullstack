@@ -153,17 +153,4 @@ http://localhost:5173
 - Database queries use parameterized statements.
 - Project and task operations are scoped to the authenticated user.
 
-## Project Goals
-
-This project was developed to practice and demonstrate full-stack development concepts, including:
-
-- Building REST APIs with Express.
-- Managing relational data with PostgreSQL.
-- Implementing authentication and authorization.
-- Developing reusable React components.
-- Connecting frontend and backend applications.
-- Structuring a maintainable full-stack codebase.
-
----
-
 **Built with React, Node.js, Express, and PostgreSQL.**
