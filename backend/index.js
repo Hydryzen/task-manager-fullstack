@@ -4,7 +4,7 @@ require('dotenv').config();
 
 const authRoutes = require('./routes/authRoutes');
 const tareaRoutes = require('./routes/tareaRoutes');
-
+const proyectoRoutes = require('./routes/proyectoRoutes');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
@@ -13,6 +13,7 @@ app.use(express.json());
 
 // --- RUTAS ---
 app.use('/api/auth', authRoutes);
+app.use('/api/proyectos', proyectoRoutes);
 app.use('/api/tareas', tareaRoutes);
 
 // Ruta de prueba
