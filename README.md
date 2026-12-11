@@ -49,7 +49,7 @@ react/
 │   ├── middlewares/
 │   ├── routes/
 │   ├── index.js
-│   └── .env
+│   └── .env.example
 │
 ├── frontend/
 │   └── src/
