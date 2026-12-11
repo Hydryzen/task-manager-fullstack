@@ -80,7 +80,7 @@ react/
 
 ```bash
 git clone https://github.com/Hydryzen/task-manager-fullstack.git
-cd REPOSITORY-NAME
+cd task-manager-fullstack
 ```
 
 
