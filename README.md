@@ -79,7 +79,7 @@ react/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Hydryzen/REPOSITORY-NAME.git
+git clone https://github.com/Hydryzen/task-manager-fullstack.git
 cd REPOSITORY-NAME
 ```
 
