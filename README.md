@@ -83,7 +83,6 @@ git clone https://github.com/Hydryzen/task-manager-fullstack.git
 cd REPOSITORY-NAME
 ```
 
-Replace `REPOSITORY-NAME` with your actual GitHub repository name.
 
 ### 2. Database Setup
 
